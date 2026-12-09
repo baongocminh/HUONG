@@ -104,8 +104,21 @@
 },
 {
    "url":    "https://raw.githubusercontent.com/baongocminh/namxua/refs/heads/main/GIO%20(20).JPG",
-   "note":  "26 chờ update ..."
+   "note":  "26"
+  },
+{
+   "url":    "https://archive.org/download/fixall_202612/FIXALL.zip/SON1.jpg",
+   "note":  "27"
+},
+{
+   "url":    "https://archive.org/download/fixall_202612/FIXALL.zip/SON2.jpg",
+   "note":  "28"
+},
+{
+   "url":    "https://archive.org/download/fixall_202612/FIXALL.zip/SONC3.jpg",
+   "note":  "29"
 
+  
      }
   ]
 }    
